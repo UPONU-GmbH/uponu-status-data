@@ -11,11 +11,10 @@
   ],
   "upcomingMaintenance": [
     {
-      "title": "Wartung der VDI Verbindungssysteme - 09.12 ab 20:00 Uhr",
-      "text": "Am 09.12.2026 ab 20 Uhr führen wir wichtige Wartungsarbeiten an den zentralen Systemen für die VDI Verbindung zu den Terminalserver Arbeitsplätzen durch. Da die zentralen Verbindungssysteme dabei mehrfach neu gestartet werden müssen, kann es während der gesamten Wartung zu Verbindungsabbrüchen kommen, und die einzelnen Terminalserver sind zeitweise nicht erreichbar. Sobald die Wartung abgeschlossen ist, aktualisieren wir die Statusseite.",
+      "title": "Wartungsarbeiten an Storage-Systemen - 26.12.2026",
+      "text": "Am 26.12 werden Wartungsarbeiten an unseren Storage-Systemen durchgeführt wodurch es zu einer erhöhten Latenz kommen kann. Die Wartungsarbeiten werden voraussichtlich bis zum 27.12 dauern.",
       "tag": ["uponu"]
     }
-
   ],
 
   "returningMaintenance": [
@@ -51,6 +50,11 @@
     }
   ],
   "closedMaintenance": [
+    {
+      "title": "Wartung der VDI Verbindungssysteme - 09.12 ab 20:00 Uhr",
+      "text": "Am 09.12.2026 ab 20 Uhr führen wir wichtige Wartungsarbeiten an den zentralen Systemen für die VDI Verbindung zu den Terminalserver Arbeitsplätzen durch. Da die zentralen Verbindungssysteme dabei mehrfach neu gestartet werden müssen, kann es während der gesamten Wartung zu Verbindungsabbrüchen kommen, und die einzelnen Terminalserver sind zeitweise nicht erreichbar. Sobald die Wartung abgeschlossen ist, aktualisieren wir die Statusseite.",
+      "tag": ["uponu"]
+    },
     {
       "title": "Wartung der VDI Verbindungssysteme - 02.12 ab 20:00 Uhr",
       "text": "Am 02.12.2026 ab 20 Uhr führen wir wichtige Wartungsarbeiten an den zentralen Systemen für die VDI Verbindung zu den Terminalserver Arbeitsplätzen durch. Ausfälle oder Verbindungsprobleme sind dabei nicht zu erwarten. Sobald die Wartung abgeschlossen ist, aktualisieren wir die Statusseite.",
@@ -120,126 +124,6 @@
       "title": "Geplante Wartungsarbeiten - Openstack Umgebung – 30.07.2026, 20:00 - 21:00 Uhr",
       "text": "Am Donnerstag, den 30.07.2026 finden in der Zeit von 20:00 - 21:00 Uhr geplante Wartungsarbeiten an unserer Openstack Umgebung statt. Während dieses Zeitraums kann es zu kurzen Unterbrechungen der Netzwerkverbindung kommen. Wir bemühen uns, die Auswirkungen auf den laufenden Betrieb so gering wie möglich zu halten.",
       "tag": ["uponu"]
-    },
-    {
-      "title": "Omnissa Horizon VDI Systeme - 24.06 20:00 Uhr",
-      "text": "Am 24.06 ab 20 Uhr wird ein Hotfix für die Verbindungsserver der virtuellen Arbeitsumgebung eingespielt, um ein aktuelles Problem zu beheben.\nIm Anschluss kann es vereinzelt zu kurzen Sitzungsunterbrechungen kommen.\nVielen Dank für Ihr Verständnis.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Wartung WAN Anbindung - 30.05 22-23 Uhr",
-      "text": "Am Samstag, den 30. Mai 2026, werden in der Zeit von 22:00 Uhr bis 23:00 Uhr Wartungsarbeiten an unserer WAN-Anbindung durchgeführt.\nWährend des Wartungsfensters kann es zu kurzzeitigen Verbindungsunterbrechungen kommen. Dadurch können beispielsweise Omnissa Horizon-Verbindungen getrennt werden oder der E-Mail-Server vorübergehend nicht erreichbar sein.\nNach Abschluss der Wartungsarbeiten werden wir die Statusseite aktualisieren.\n",
-      "tag": ["uponu", "dinfra"]
-    },  
-    {
-      "title": "Omnissa Horizon VDI Systeme - 24.05 9-17 Uhr",
-      "text": "Auf den zentralen Systemen für die VDI Verbindung zu den Terminalserver Arbeitsplätzen werden wichtige Wartungen durchgeführt. Während der gesamten Wartung kann es zu Verbindungsaussetzern und einer nicht erreichbarkeit der einzelnen Terminalserver kommen da die zentralen Verbindungssysteme mehrfach neugestartet werden müssen. Sobald die Wartung abgeschlossen ist wird die Statusseite aktualisiert.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Wartungsarbeiten an Storage-Systemen - 06.05.2026 21-23 Uhr",
-      "text": "Heute Abend werden ab 21:00 Uhr Wartungsarbeiten an unseren Storage-Systemen durchgeführt.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Globale DNS Probleme für .de Domains - 05.05.2026 22:30 Uhr",
-      "text": "Aktuell gibt es anhaltende globale DNS-Probleme mit .de-Domains.\nDies betrifft auch unsere .de-Domains.\nDie Ursache liegt innerhalb der Root-DNS-Zone der .de-Domains außerhalb unseres Einflussbereichs und betrifft nach zufälligem Muster potenziell alle .de-Domains.\nWeichen Sie bitte auf unsere Services aus, die unabhängig von der .de-Domain sind:\n\nWir aktualisieren diesen Beitrag sobald uns weitere Informationen vorliegen.\n\n-*VDI: view.paar-it.de -> vdi01.host-it.cloud*-\n-*2FA VDI: view2fa.paar-it.de -> vdi2fa01.host-it.cloud*-\n[Anleitung zur Einrichtung des Horizon View Clients](https://download.uponu.com/download/OmnissaHorizonClient-Anleitungen/Omnissa%20Horizon%20-%20Bedienungsanleitung.pdf)",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Wartungsarbeiten Reverse  Proxy",
-      "text": "Am 22.04.2026 finden zwischen 20:30 und 22:30 Uhr Wartungsarbeiten an unserem Reverse Proxy statt. In diesem Zeitraum kann es vorkommen, dass einige Domains vorübergehend nicht erreichbar sind. Wir informieren Sie über die Statusseite, sobald die Arbeiten abgeschlossen sind.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Umstellung Mailgateway-Dienste",
-      "text": "Am 21.04.2026 findet zwischen 17:00 und 23:00 Uhr die geplante Umstellung des Mailgateway-Dienstes statt. In diesem Zeitraum kann es vorkommen, dass E-Mail verzögert zugestellt werden. Wir informieren Sie hier, sobald die Arbeiten abgeschlossen sind.",
-       "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Geplanter Neustart Horzion API",
-      "text": "Am 21.04.2026 wird zwischen 20:00 und 21:00 Uhr eine Wartung an der Horizon API durchgeführt, wodurch diese vorübergehend nicht erreichbar sein wird.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Geplante Wartungsarbeiten - 19.03.2026 - 22:30 bis 22:50 Uhr",
-      "text": "Die geplanten Wartungsarbeiten wurden ohne Betriebsbeeinträchtigungen durchgeführt.",
-      "tag": ["ups"]
-    },
-    {
-      "title": "Zertifikatstausch 01.04.2026 19 - 21 Uhr",
-      "text": "Die Zertifkate für exchange.mx-rec.de werden am genannten Termin getauscht. Dadurch kann es kurzzeitig zu Fehlermeldungen bei Emailclients kommen.Eventuell ist nach dem Tausch ein Neustart Ihres Emailclients notwendig",
-      "tag": ["dinfra", "uponu"]
-    },
-    {
-      "title": "Omnissa Horizon VDI Systeme - 11.03 17:00 Uhr",
-      "text": "Heute um 17:00 Uhr wird ein System für die virtuelle Arbeitsumgebung neu gestartet, um ein aktuelles Problem zu beheben.\nIm Anschluss kann es vereinzelt zu kurzen Sitzungsunterbrechungen kommen.\nVielen Dank für Ihr Verständnis.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Omnissa Horizon VDI Systeme - 08.03 9-22 Uhr",
-      "text": "Auf den zentralen Systemen für die VDI Verbindung zu den Terminalserver Arbeitsplätzen werden wichtige Wartungen durchgeführt. Während der gesamten Wartung kann es zu Verbindungsaussetzern und einer nicht erreichbarkeit der einzelnen Terminalserver kommen da die zentralen Verbindungssysteme mehrfach neugestartet werden müssen. Sobald die Wartung abgeschlossen ist wird die Statusseite aktualisiert.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "E-Mail Spamfilter - 24.02 17-18 Uhr",
-      "text": "Auf den E-Mail Systemen für die Spamfilterung werden wichtige Sicherheitsupdates installiert. Während des Updates kann es zu Verzögerungen der E-Mail zustellung und des empfangs kommen, es gehen keine E-Mails verloren. Sobald die Wartung abgeschlossen ist wird die Statusseite aktualisiert.",
-      "tag": ["uponu","dinfra"]
-    },
-    {
-      "title": "Wartung Firewallsysteme - 07.02.2026 9-11 Uhr",
-      "text": "Am 07.02.2026 werden Wartungen an den Firewallsystemen durchgeführt. Die Datacenter und Kunden Firewalls sind betroffen. Trotz des redundanten Aufbaus kann es vereinzelt zu Verbindungsabbrüchen kommen.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Firmware-Update der Datacenter Firewalls - 22.01.2026 19:00 - 23 Uhr",
-      "text": "Am 22.01.2026 werden Firmware-Update in den Datacenter Firewall Systemen eingespielt. Trotz des redundanten Aufbaus kann es vereinzelt zu Verbindungsabbrüchen kommen.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Firmware-Update der Datacenter Firewalls - 21.01.2026 20:30 - 23 Uhr",
-      "text": "Am 21.01.2026 werden Firmware-Update in den Datacenter Firewall Systemen eingespielt. Trotz des redundanten Aufbaus kann es vereinzelt zu Verbindungsabbrüchen kommen.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Geplante Wartungsarbeiten - 20.12.2025 ab 09:00",
-      "text": "Am 20.12.2025 werden zwischen 9 und 14 Uhr Wartungsarbeiten an einigen Servern durchgeführt. Die betroffenen Kunden wurden von uns per Mail kontaktiert. Im Rahmen dieser Wartung verändert sich der Name der Ressourcenprofile (Flavor), wodurch die Systeme einmal neugestartet werden müssen. Die Änderungen an den Systemen beschränkt sich auf einen Neustart des Systems, danach ist die Wartung für das jeweilige System beendet. Eventuelle Abhängigkeiten werden von uns beim Neustart beachtet. Diese Maßnahme dient der Vereinheitlichung, besseren Übersicht und langfristigen Wartbarkeit unserer Plattform. \n Durch die Wartung stehen alle Systeme kurzfristig während des Neustarts nicht zur Verfügung.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Geplante Wartungsarbeiten OpenStack - 11.12.2025 ab 17:00 Uhr",
-      "text": "Am 11.12.2025 führen wir Wartungsarbeiten an unseren OpenStack Systemen durch. Während der Wartungsarbeiten kann es zu Einschränkungen beim erstellen von Volumes, Instanzen und Netzwerken kommen.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Geplante Wartungsarbeiten 2FA Anmeldung - 26.11.2025 ab 20:00 Uhr",
-      "text": "Am 26.11.2025 führen wir Wartungsarbeiten an unseren 2-Faktor Systemen durch. Während der Wartungsarbeiten kann es sein das die Anmeldung mit dem 2-Faktor nicht möglich ist. Betroffen sind **view2fa.paar-it.de** und **vdi2fa01.host-it.cloud**\n Nach Abschluss der Arbeiten aktualisieren wir die Seite umgehend.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Geplante Wartungsarbeiten - 25.11.2025- Update 22.00 Uhr",
-      "text": "Am 25.11.2025 führen wir Wartungsarbeiten an unserer Serverinfrastruktur durch.\nDie Arbeiten finden im Zeitraum von 19:00 bis 22:00 Uhr statt.\n\nIn diesem Zeitraum kann es zu Einschränkungen bei der Erstellung von neuen Instanzen und Volumes kommen. Wir bemühen uns selbstverständlich, diese so gering wie möglich zu halten.\n\nNach Abschluss der Arbeiten aktualisieren wir die Seite umgehend.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Update 16:00 Uhr - Wartungsarbeiten Backup Storage - 24.10.2025",
-      "text": "Auf den Backup Storage Systemen werden routinemäßig Updates installiert. Während der Updates kann es zu Verbindungsaussetzern und einer nicht erreichbarkeit der einzelnen Backups kommen. Sobald die Wartung abgeschlossen ist wird die Statusseite aktualisiert.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Update 01.10.2025 11:59 Uhr - Geplante Wartungsarbeiten OpenStack – 30.09.2025 ab 18 Uhr",
-      "text": "Am **30.09.2025 ab 18 Uhr** werden Systeme unserer OpenStack Hosting Umgebung aktualisiert. Während der aktualisierung ist es nur eingeschränkt oder nicht möglich neue Instanzen, Netzwerke usw. anzulegen. Sobald die Wartung abgeschlossen ist wird die Status Seite aktualisiert.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Update 04.09.2025 23:04 Uhr - Wartung Core Netzwerk - 04.09.2025 ab 22 Uhr",
-      "text": "Am 04.09.2025 werden ab 22 Uhr dringende Wartungen am Core Netzwerk des Rechenzentrums durchgeführt wodurch es zu Verbindungsabbrüchen und nichterreichbarkeit bestimmter Dienste kommen kann.\nBetroffen sind die folgenden Dienste:\n-*Omnissa Horizon VDI Arbeitsplätze*- -*Webserver*- -*Nextcloud Systeme*-",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Update 02.09.2025 21:13 - Wartung Firewall Systeme 02.09.2025 - ab 20 Uhr",
-      "text": "Am 02.09.2025 werden ab 20 Uhr Wartungen an Firewall Systemen durchgeführt wodurch es zu kurzen Verbindungsabbrüchen kommen kann.",
-      "tag": ["uponu", "dinfra"]
     }
   ],
   "resolvedIncidents": [
@@ -257,81 +141,6 @@
       "title": "Sicherheitslücke PHP - 21.10.2026",
       "text": "Vorsorgliche Abschaltung PHP-basierter Dienste – Status: Maßnahme aktiv seit 21.10.2026. Aufgrund einer kritischen Sicherheitslücke in PHP (BSI-Warnmeldung WID-SEC-2026-4055) haben wir alle PHP-basierten Dienste vorsorglich vom Netz genommen. Betroffene Dienste: Nextcloud und das UPONU Ticketsystem (Tanss) sind derzeit nicht erreichbar. Alle anderen Dienste laufen normal weiter, Ihre Daten bleiben vollständig erhalten. Weiteres Vorgehen: Sobald die Sicherheitsupdates veröffentlicht sind, spielen wir sie ein. Nach einem Funktionstest nehmen wir die Dienste schrittweise wieder in Betrieb. Support: Während das Ticketsystem nicht verfügbar ist, erreichen Sie uns telefonisch unter 0271/2229580. Wir aktualisieren diese Meldung, sobald die Dienste wieder verfügbar sind.",
       "tag": ["uponu"]
-    },
-    {
-      "title": "Störung  - 04.08.26 16:18 Uhr bis 16:42 Uhr",
-      "text": "Von 16:18 Uhr bis 16:32 Uhr waren Nextcloud-Instanzen nicht erreichbar. Von 16:18 Uhr bis 16:42 Uhr war die Telefonie nicht erreichbar.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Störung  - 21.07.26 15:50 Uhr - 16:00 Uhr",
-      "text": "Zwischen 15:50 Uhr und 16:00 Uhr gab es eine kurze Störung. Ursache waren Arbeiten an einer Netzwerkkomponente im Rechenzentrum. Der Betrieb läuft seit 16:00 Uhr wieder vollständig und normal.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Störung Mailversand ESA - 02.07.26 11:00 Uhr - 23:00 Uhr",
-      "text": "Zwischen 11:00 Uhr und 23:00 Uhr kam es beim Versand von E-Mails über die ESA zu Verzögerungen. Betroffene E-Mails wurden mit Verspätung zugestellt. Das Problem ist inzwischen behoben, der Mailversand läuft wieder normal..",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Switch Failover Update 19.05 9:30 Uhr",
-      "text": "Das Problem konnte identifiziert und behoben werden.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Switch Failover Update 19.05 8:45 Uhr",
-      "text": "Wir untersuchen gerade einen Failover einer BGP Switch Session. Durch den Failover sind teile des Basic Clusters nur eingeschränkt verfügbar gewesen und Systeme müssen ggf. neugestartet werden.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Zertifikatsfehler 07.04.2026",
-      "text": "Die D-Trust (Bundesdruckerei) hat im Zuge aktueller externer Vorgaben kurzfristig bereits ausgestellte Zertifikate zurückgezogen und durch neue ersetzt. Diese Maßnahme wurde zum 06.04.2026 wirksam und betrifft eine Vielzahl von Zertifikaten und liegt außerhalb unseres Einflussbereichs.\nDie daraus resultierenden Anpassungen werden derzeit in den entsprechenden Systemumgebungen umgesetzt. Den Austausch der betroffenen Zertifikate führen wir aktuell mit hoher Priorität und entsprechendem Nachdruck durch. Der Prozess ist bereits weit fortgeschritten und wird in Kürze abgeschlossen sein.\nVielen Dank für Ihr Verständnis.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Behoben - Störung Mailversand - 27.02.26 Update 11:02 Uhr",
-      "text": "Der Versand und Empfang von E-Mails ist vollständig wiederhergestellt. Die Warteschlangen werden abgearbeitet und die Nachrichten zugestellt.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Störung Mailversand - 27.02.26 8:48 Uhr",
-      "text": "Aktuell kann der Versand und Empfang von E-Mails gestört sein. Es gehen keine E-Mails verloren. Wir untersuchen das Problem mit höchster Priorität und aktualisieren die Statusseite, sobald weitere Informationen vorliegen.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "24.02.26 Update 10:55 Uhr",
-      "text": "Die betroffenen Systeme wurden erfolgreich neu gestartet und fahren derzeit sukzessive wieder hoch. Die vollständige Verfügbarkeit aller Services wird in Kürze wiederhergestellt sein. Während der Hochlaufphase kann es vereinzelt noch zu kurzen Verzögerungen oder Einschränkungen kommen.",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "24.02.26 Update 13:30 Uhr",
-      "text": "Alle Systeme sind verfügbar",
-      "tag": ["uponu"]
-    },
-    {
-      "title": "Störung - 24.02.2026 - 10:20 bis 11:10 Uhr",
-      "text": "Am 24.02.2026 um 10:20 Uhr gab es eine Störung des SaaS Dienst mail:u Secure. Ab 10:50 Uhr waren die Dienste wieder verfügbar und die bis dahin angestauten E-Mails wurden bis 11:10 Uhr bearbeitet und damit der Normalbetrieb wiederhergestellt.",
-      "tag": ["ups"]
-    },
-    {
-      "title": "Störung - 19.02.2026 - 8:46 bis 9:50 Uhr",
-      "text": "Am 19.02.2026 um 8:46 Uhr gab es eine Störung des SaaS Dienst. Ab 9:30 Uhr waren die Dienste wieder verfügbar und die bis dahin angestauten E-Mails wurden bis 9:50 Uhr bearbeitet und damit der Normalbetrieb wiederhergestellt.",
-      "tag": ["ups"]
-    },
-    {
-      "title": "Windows Systeme",
-      "text": "Im Zuge des regulären Microsoft Patchdays kam es nach den planmäßigen automatischen Neustarts vereinzelt zu Systembeeinträchtigungen. Hintergrund sind von Microsoft ausgerollte, als hochkritisch eingestufte Sicherheitsupdates.\nDie identifizierten Auswirkungen wurden umgehend analysiert und behoben.\nAktuell laufen alle Systeme wieder stabil und im Regelbetrieb.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "Update 12.02.2026 11:47 Uhr - Exchange Mailhosting",
-      "text": "Durch die Februar Updates von Microsoft für Exchange Systeme gibt es aktuell Probleme beim Login in das Webmail Portal (OWA) über https://exchange.mx-rec.de.\nDas Verhalten wird untersucht und geprüft. Die Statusseite wird aktualisiert sobald das Problem behoben ist.",
-      "tag": ["uponu", "dinfra"]
-    },
-    {
-      "title": "29.09.2025 – 09:38 Uhr",
-      "text": "Aufgrund einer aktuellen Störung kommt es zu einzelnen Systemausfällen. Unser Team arbeitet an der Behebung.",
-      "tag": ["uponu", "dinfra"]
     }
   ]
 }
